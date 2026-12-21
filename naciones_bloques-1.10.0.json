@@ -1,0 +1,125 @@
+{
+ "format_version": 1,
+ "blocks": {
+  "minecraft:brown_mushroom_block": {
+   "name": "naciones_buque_cubierta",
+   "display_name": "Cubierta del buque",
+   "included_in_creative_inventory": false,
+   "only_override_states": true,
+   "state_overrides": {
+    "down=false,east=false,north=false,south=false,up=false,west=false": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "naciones_buque_casco",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "naciones_buque_cubierta",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "naciones_buque_casco",
+       "render_method": "opaque"
+      }
+     }
+    }
+   },
+   "geometry": "minecraft:geometry.full_block",
+   "material_instances": {
+    "*": {
+     "texture": "naciones_buque_casco",
+     "render_method": "opaque"
+    },
+    "up": {
+     "texture": "naciones_buque_cubierta",
+     "render_method": "opaque"
+    },
+    "down": {
+     "texture": "naciones_buque_casco",
+     "render_method": "opaque"
+    }
+   }
+  },
+  "minecraft:red_mushroom_block": {
+   "name": "naciones_buque_casco",
+   "display_name": "Casco del buque",
+   "included_in_creative_inventory": false,
+   "only_override_states": true,
+   "state_overrides": {
+    "down=false,east=false,north=false,south=false,up=false,west=false": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "naciones_buque_casco",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "naciones_buque_casco",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "naciones_buque_casco",
+       "render_method": "opaque"
+      }
+     }
+    }
+   },
+   "geometry": "minecraft:geometry.full_block",
+   "material_instances": {
+    "*": {
+     "texture": "naciones_buque_casco",
+     "render_method": "opaque"
+    },
+    "up": {
+     "texture": "naciones_buque_casco",
+     "render_method": "opaque"
+    },
+    "down": {
+     "texture": "naciones_buque_casco",
+     "render_method": "opaque"
+    }
+   }
+  },
+  "minecraft:mushroom_stem": {
+   "name": "naciones_buque_super",
+   "display_name": "Superestructura del buque",
+   "included_in_creative_inventory": false,
+   "only_override_states": true,
+   "state_overrides": {
+    "down=false,east=false,north=false,south=false,up=false,west=false": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "naciones_buque_super",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "naciones_buque_super",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "naciones_buque_casco",
+       "render_method": "opaque"
+      }
+     }
+    }
+   },
+   "geometry": "minecraft:geometry.full_block",
+   "material_instances": {
+    "*": {
+     "texture": "naciones_buque_super",
+     "render_method": "opaque"
+    },
+    "up": {
+     "texture": "naciones_buque_super",
+     "render_method": "opaque"
+    },
+    "down": {
+     "texture": "naciones_buque_casco",
+     "render_method": "opaque"
+    }
+   }
+  }
+ }
+}
